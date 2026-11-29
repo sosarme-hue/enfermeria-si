@@ -2008,5 +2008,143 @@
   "tema": "mitos",
   "l": "etapas-de-la-vida/salud-mental-y-riesgo-de-suicidio/",
   "id": 145
+ },
+ {
+  "q": "Durante una extracción de sangre venosa, ¿cuánto tiempo como máximo se deja puesto el compresor?",
+  "o": [
+   "30 segundos",
+   "3 minutos",
+   "1 minuto",
+   "5 minutos"
+  ],
+  "a": 2,
+  "x": "No más de 1 minuto, porque mantenerlo más altera algunos resultados. Se coloca 7–10 cm por encima del punto de punción.",
+  "tema": "tecnicas",
+  "l": "tecnicas/extraccion-de-sangre/",
+  "id": 146
+ },
+ {
+  "q": "¿Cómo se escribe de forma segura una dosis de insulina en una prescripción o un registro?",
+  "o": [
+   "10 unidades",
+   "10 U",
+   "10,0 unidades",
+   "10,0 U"
+  ],
+  "a": 0,
+  "x": "Se escribe «unidades» completo, nunca «U», y sin ceros detrás de la coma. Así se evitan errores de lectura con un medicamento de alto riesgo.",
+  "tema": "seguridad",
+  "l": "tecnicas/administracion-segura-de-medicacion/",
+  "id": 147
+ },
+ {
+  "q": "¿Cómo debe inspirar una persona que usa un inhalador de polvo seco, como un Turbuhaler o un Ellipta?",
+  "o": [
+   "Lenta y profunda, durante 3–5 segundos",
+   "Con 5–6 respiraciones normales",
+   "Con varias inspiraciones cortas y suaves",
+   "Rápida y enérgica desde el principio"
+  ],
+  "a": 3,
+  "x": "El polvo seco necesita una inspiración rápida y fuerte. La inspiración lenta y profunda es la del cartucho presurizado (mejor con cámara) y la del Respimat.",
+  "tema": "tecnicas",
+  "l": "tecnicas/inhaladores/",
+  "id": 148
+ },
+ {
+  "q": "En la escala de Morse, con los cortes del estudio original, ¿a partir de qué puntuación el riesgo de caídas es alto?",
+  "o": [
+   "25 o más",
+   "51 o más",
+   "10 o más",
+   "75 o más"
+  ],
+  "a": 1,
+  "x": "0–24 es sin riesgo, 25–50 riesgo bajo y 51 o más riesgo alto. Muchos hospitales adaptan el corte (por ejemplo, 45): sigue el protocolo de tu centro.",
+  "tema": "escalas",
+  "l": "escalas/morse/",
+  "id": 149
+ },
+ {
+  "q": "Mito o realidad: «La bombona o el concentrador de oxígeno de casa puede explotar».",
+  "o": [
+   "Realidad",
+   "Mito"
+  ],
+  "a": 1,
+  "x": "Mito. El oxígeno no explota, pero hace que el fuego prenda y se propague muy deprisa: no se fuma cerca y el equipo se mantiene a 2 metros de fuentes de calor.",
+  "tema": "mitos",
+  "l": "cuidados-en-casa/oxigeno-en-casa/",
+  "id": 150
+ },
+ {
+  "q": "En el cuestionario de Pfeiffer para el deterioro cognitivo, ¿qué se cuenta?",
+  "o": [
+   "Los aciertos",
+   "El tiempo que tarda en responder",
+   "Los errores",
+   "Las preguntas que responde el familiar"
+  ],
+  "a": 2,
+  "x": "Se puntúan los errores: 0–2 es normal y a partir de 3 sugiere deterioro cognitivo. Es un cribado, no un diagnóstico.",
+  "tema": "escalas",
+  "l": "escalas/pfeiffer/",
+  "id": 151
+ },
+ {
+  "q": "En la escala RACE del ictus, ¿qué puntuación sugiere una oclusión de una arteria grande?",
+  "o": [
+   "5 o más",
+   "2 o más",
+   "Solo 9, la máxima",
+   "Menos de 3"
+  ],
+  "a": 0,
+  "x": "La RACE va de 0 a 9 y una puntuación de 5 o más sugiere oclusión de gran vaso. Ayuda a decidir el traslado directo a un hospital que pueda hacer una trombectomía.",
+  "tema": "urgencias",
+  "l": "escalas/ictus-cincinnati-y-race/",
+  "id": 152
+ },
+ {
+  "q": "¿Cómo se administra la adenosina en una taquicardia supraventricular?",
+  "o": [
+   "En perfusión lenta durante 20 minutos",
+   "Por vía intramuscular",
+   "Diluida en 100 ml de suero",
+   "En bolo rápido seguido de 20 ml de suero"
+  ],
+  "a": 3,
+  "x": "6 mg en bolo rápido por una vía gruesa y cercana, seguido de 20 ml de suero y con monitor. Avisa al paciente de que notará una sensación desagradable.",
+  "tema": "farmacos",
+  "l": "farmacos/farmacos-de-urgencias/",
+  "id": 153
+ },
+ {
+  "q": "Un paciente con un stent reciente toma doble antiagregación y quiere dejar el clopidogrel. ¿Qué le explicas?",
+  "o": [
+   "Que puede dejarlo si no ha tenido ningún sangrado",
+   "Que no lo suspenda sin consultar con quien se lo pautó, porque puede trombosarse el stent",
+   "Que lo sustituya por un anticoagulante",
+   "Que basta con tomarlo en días alternos"
+  ],
+  "a": 1,
+  "x": "Suspender la doble antiagregación antes de lo indicado puede provocar una trombosis del stent. Nunca se deja sin consultar con quien la pautó.",
+  "tema": "farmacos",
+  "l": "farmacos/estatinas-y-antiagregantes/",
+  "id": 154
+ },
+ {
+  "q": "Un niño con gastroenteritis tiene signos leves de deshidratación. ¿Qué se le ofrece para rehidratarlo?",
+  "o": [
+   "Una bebida para deportistas",
+   "Zumo de fruta",
+   "Solución de rehidratación oral de farmacia, en tomas pequeñas y frecuentes",
+   "Un refresco sin gas"
+  ],
+  "a": 2,
+  "x": "La base es la solución de rehidratación oral de baja osmolaridad, por ejemplo 5 ml cada 1–2 minutos. Las bebidas para deportistas, zumos y refrescos tienen demasiado azúcar y poca sal.",
+  "tema": "etapas",
+  "l": "etapas-de-la-vida/salud-infantil/",
+  "id": 155
  }
 ]
