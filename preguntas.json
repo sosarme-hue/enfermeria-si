@@ -2146,5 +2146,143 @@
   "tema": "etapas",
   "l": "etapas-de-la-vida/salud-infantil/",
   "id": 155
+ },
+ {
+  "q": "Para poner un enema de limpieza, ¿en qué posición se coloca a la persona?",
+  "o": [
+   "Tumbada sobre el lado derecho, con la pierna izquierda flexionada",
+   "Boca arriba, con las piernas estiradas",
+   "Tumbada sobre el lado izquierdo, con la pierna derecha flexionada",
+   "Boca abajo, con una almohada bajo la cadera"
+  ],
+  "a": 2,
+  "x": "Es la posición de Sims: sobre el lado izquierdo y con la pierna derecha flexionada, el líquido sigue el trayecto natural del colon.",
+  "tema": "tecnicas",
+  "l": "tecnicas/enemas-y-fecalomas/",
+  "id": 156
+ },
+ {
+  "q": "¿En qué suero se diluye la amiodarona intravenosa?",
+  "o": [
+   "Glucosa al 5 %",
+   "Suero fisiológico",
+   "Ringer lactato",
+   "Bicarbonato sódico 1 molar"
+  ],
+  "a": 0,
+  "x": "La amiodarona se diluye solo en glucosa al 5 %. Irrita mucho la vena, así que para perfusiones prolongadas se recomienda una vía central.",
+  "tema": "farmacos",
+  "l": "farmacos/diluciones-y-compatibilidades/",
+  "id": 157
+ },
+ {
+  "q": "Del test de Apgar, ¿qué signo es el menos fiable?",
+  "o": [
+   "La frecuencia cardiaca",
+   "El tono muscular",
+   "El esfuerzo respiratorio",
+   "El color"
+  ],
+  "a": 3,
+  "x": "Muchos recién nacidos sanos tienen las manos y los pies azulados en los primeros minutos. Además, el Apgar no sirve para decidir si hay que reanimar: eso no espera al minuto.",
+  "tema": "escalas",
+  "l": "escalas/apgar/",
+  "id": 158
+ },
+ {
+  "q": "¿Cómo NO debe administrarse nunca el cloruro potásico?",
+  "o": [
+   "Diluido en un suero",
+   "En perfusión",
+   "En bolo o por vía intravenosa directa",
+   "Como solución ya preparada"
+  ],
+  "a": 2,
+  "x": "El cloruro potásico va siempre diluido y en perfusión, nunca en bolo. Se prefieren las soluciones ya preparadas y muchos protocolos limitan la concentración y la velocidad por vía periférica.",
+  "tema": "seguridad",
+  "l": "farmacos/diluciones-y-compatibilidades/",
+  "id": 159
+ },
+ {
+  "q": "En un adulto, ¿qué diuresis mantenida durante varias horas es un signo de alarma?",
+  "o": [
+   "Menos de 0,5 ml/kg/h",
+   "Más de 1 ml/kg/h",
+   "Alrededor de 1,5 ml/kg/h",
+   "Más de 2 ml/kg/h"
+  ],
+  "a": 0,
+  "x": "Una diuresis menor de 0,5 ml/kg/h durante varias horas es un signo de alarma. Conviene medirla siempre con la misma referencia, horaria en el paciente crítico.",
+  "tema": "escalas",
+  "l": "escalas/medidas-corporales-y-balance/",
+  "id": 160
+ },
+ {
+  "q": "Para prevenir caídas en las personas mayores, ¿qué medida tiene más pruebas a favor?",
+  "o": [
+   "Caminar lo menos posible",
+   "Usar zapatillas abiertas y cómodas",
+   "Tomar algo para dormir toda la noche seguida",
+   "Ejercicio de fuerza y equilibrio, al menos tres veces por semana"
+  ],
+  "a": 3,
+  "x": "El ejercicio de fuerza y equilibrio es la medida con más pruebas. También ayudan revisar la medicación y la vista, el calzado cerrado y adaptar la casa.",
+  "tema": "etapas",
+  "l": "cuidados-en-casa/prevenir-caidas/",
+  "id": 161
+ },
+ {
+  "q": "Una persona vive en casa con una sonda vesical. ¿Dónde debe llevar la bolsa?",
+  "o": [
+   "Siempre por debajo de la vejiga y sin que toque el suelo",
+   "A la altura del pecho",
+   "Por encima de la vejiga, para que no gotee",
+   "Apoyada en el suelo junto a la cama"
+  ],
+  "a": 0,
+  "x": "Por debajo de la vejiga la orina no vuelve hacia atrás. Se vacía cuando está llena hasta la mitad o dos tercios y no se desconecta de la sonda si no hace falta.",
+  "tema": "tecnicas",
+  "l": "cuidados-en-casa/sonda-vesical-en-casa/",
+  "id": 162
+ },
+ {
+  "q": "Mito o realidad: «En sus últimos días, hay que insistir para que la persona coma y beba, o pasará hambre y sed».",
+  "o": [
+   "Realidad",
+   "Mito"
+  ],
+  "a": 1,
+  "x": "Es un mito. En esta fase no pasa hambre ni sed como antes y no hay que forzarle. Lo que da confort es humedecer la boca con frecuencia y proteger los labios.",
+  "tema": "mitos",
+  "l": "cuidados-en-casa/final-de-vida-en-casa/",
+  "id": 163
+ },
+ {
+  "q": "¿Cuál es la «pregunta sorpresa» con la que empieza el instrumento NECPAL?",
+  "o": [
+   "¿Le sorprendería que esta persona ingresara este mes?",
+   "¿Le sorprendería que se recuperara del todo?",
+   "¿Le sorprendería que esta persona muriera en los próximos 12 meses?",
+   "¿Le sorprende el número de fármacos que toma?"
+  ],
+  "a": 2,
+  "x": "Si la respuesta es «no», se buscan otros indicadores de enfermedad crónica avanzada. El NECPAL no predice la muerte: sirve para abrir la conversación y planificar.",
+  "tema": "cronicos",
+  "l": "comunitaria/paciente-cronico-complejo/",
+  "id": 164
+ },
+ {
+  "q": "Un hombre con insuficiencia cardiaca ha ganado 2 kg y tiene edemas en los tobillos: come con sal y no siempre toma el diurético. ¿Qué diagnóstico enfermero describe esa sobrecarga?",
+  "o": [
+   "Intolerancia a la actividad",
+   "Deterioro de la movilidad física",
+   "Riesgo de caídas",
+   "Exceso de volumen de líquidos"
+  ],
+  "a": 3,
+  "x": "Es «Exceso de volumen de líquidos», relacionado con la sal y la toma irregular del diurético y manifestado por el aumento de peso y los edemas. Se trabaja con el manejo de la hipervolemia.",
+  "tema": "proceso",
+  "l": "proceso-enfermero/plan-de-cuidados-insuficiencia-cardiaca/",
+  "id": 165
  }
 ]
