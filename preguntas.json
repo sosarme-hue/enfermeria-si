@@ -2284,5 +2284,142 @@
   "tema": "proceso",
   "l": "proceso-enfermero/plan-de-cuidados-insuficiencia-cardiaca/",
   "id": 165
+ },
+ {
+  "q": "Para programar en ml/h una perfusión pautada en µg/kg/min, ¿qué fórmula se usa?",
+  "o": [
+   "ml/h = dosis × peso ÷ concentración (mg/ml)",
+   "ml/h = concentración × 60 ÷ (dosis × peso)",
+   "ml/h = dosis × 60 ÷ peso",
+   "ml/h = dosis (µg/kg/min) × peso × 60 ÷ concentración (µg/ml)"
+  ],
+  "a": 3,
+  "x": "Se multiplica la dosis por el peso y por 60 (para pasar de minutos a horas) y se divide entre la concentración de la mezcla en µg/ml. La concentración se comprueba en la etiqueta, no de memoria.",
+  "tema": "farmacos",
+  "l": "escalas/perfusiones/",
+  "id": 166
+ },
+ {
+  "q": "Por una línea con una perfusión de un fármaco vasoactivo, como la noradrenalina, ¿qué no debe hacerse?",
+  "o": [
+   "Administrar bolos de otros fármacos",
+   "Etiquetarla con el fármaco, la concentración y la fecha",
+   "Usar una bomba inteligente con límites de dosis",
+   "Comprobar que la vía es la indicada"
+  ],
+  "a": 0,
+  "x": "No se administran bolos por una línea con perfusión de vasoactivos. Lo correcto es etiquetarla, usar bombas inteligentes con biblioteca de fármacos y comprobar si la vía es central o periférica.",
+  "tema": "seguridad",
+  "l": "escalas/perfusiones/",
+  "id": 167
+ },
+ {
+  "q": "Una persona mayor se cae en casa y parece que no se ha hecho daño: no se ha golpeado la cabeza y está como siempre. ¿Qué se aconseja a la familia?",
+  "o": [
+   "Nada, si no hay herida no hace falta consultar",
+   "Llamar hoy a su centro de salud",
+   "Llamar siempre al 112",
+   "Esperar a la próxima revisión"
+  ],
+  "a": 1,
+  "x": "Una caída, aunque parezca sin daño, es motivo para llamar ese mismo día al centro de salud. Se llama al 112 si hay golpe en la cabeza con somnolencia, convulsiones o una hemorragia que no para.",
+  "tema": "urgencias",
+  "l": "cuidados-en-casa/cuando-pedir-ayuda/",
+  "id": 168
+ },
+ {
+  "q": "En la Ley de Dependencia (Ley 39/2006), ¿qué grado corresponde a la gran dependencia?",
+  "o": [
+   "Grado I",
+   "Grado II",
+   "Grado III"
+  ],
+  "a": 2,
+  "x": "Se reconocen tres grados: I (moderada), II (severa) y III (gran dependencia). Después se elabora un programa individual de atención con los servicios o prestaciones que correspondan.",
+  "tema": "etapas",
+  "l": "cuidados-en-casa/cuidar-a-quien-cuida/",
+  "id": 169
+ },
+ {
+  "q": "Mito o realidad: «Si cuidas de un familiar dependiente, pedir ayuda y tomarte descansos es egoísta».",
+  "o": [
+   "Realidad",
+   "Mito"
+  ],
+  "a": 1,
+  "x": "Mito. Pedir ayuda y descansar es la forma de poder seguir cuidando. Sentir culpa al descansar es, de hecho, una de las señales de sobrecarga.",
+  "tema": "mitos",
+  "l": "cuidados-en-casa/cuidar-a-quien-cuida/",
+  "id": 170
+ },
+ {
+  "q": "Tras una operación, y salvo que le indiquen otra cosa, ¿a partir de cuándo puede ducharse normalmente la persona?",
+  "o": [
+   "A partir de las 48 horas",
+   "A partir de las 6 horas",
+   "Solo cuando le quiten los puntos",
+   "Al cabo de un mes"
+  ],
+  "a": 0,
+  "x": "Normalmente puede ducharse a partir de las 48 horas de la operación, secando la herida con toques suaves y sin frotar. Los puntos o grapas se retiran entre los 7 y los 14 días según la zona.",
+  "tema": "tecnicas",
+  "l": "cuidados-en-casa/heridas-en-casa/",
+  "id": 171
+ },
+ {
+  "q": "Una mujer de 84 años se ha caído dos veces en seis meses y toma lorazepam cada noche desde hace años. En su plan de cuidados, ¿qué se plantea con su médico sobre ese fármaco?",
+  "o": [
+   "Subir la dosis para que no se levante de noche",
+   "Suspenderlo de golpe ese mismo día",
+   "Mantenerlo igual, porque no influye en las caídas",
+   "Valorar su retirada gradual"
+  ],
+  "a": 3,
+  "x": "Las benzodiacepinas son un factor de riesgo de caídas. Dentro de la prevención de caídas se revisa la medicación con su médico para valorar la retirada gradual del hipnótico y el horario del diurético.",
+  "tema": "proceso",
+  "l": "proceso-enfermero/plan-de-cuidados-riesgo-de-caidas/",
+  "id": 172
+ },
+ {
+  "q": "En la valoración integral de la atención domiciliaria (ATDOM), ¿qué escalas se usan para la dimensión social y del entorno?",
+  "o": [
+   "Barthel y Lawton-Brody",
+   "Pfeiffer y 4AT",
+   "Gijón y Zarit",
+   "Braden y MNA-SF"
+  ],
+  "a": 2,
+  "x": "Lo social se valora con la escala de Gijón y la sobrecarga de quien cuida con la de Zarit. Barthel y Lawton-Brody son funcionales, Pfeiffer y 4AT cognitivas, y Braden y MNA-SF clínicas.",
+  "tema": "escalas",
+  "l": "comunitaria/atencion-domiciliaria/",
+  "id": 173
+ },
+ {
+  "q": "Tras un alta hospitalaria, ¿cuándo se recomienda contactar desde primaria con la persona, con una llamada o una visita?",
+  "o": [
+   "En la siguiente revisión anual",
+   "En las 48–72 horas siguientes, antes si es frágil o vive sola",
+   "Solo si la familia llama",
+   "Al cabo de un mes"
+  ],
+  "a": 1,
+  "x": "Los primeros días tras el alta son de alto riesgo de errores de medicación, descompensaciones y reingresos. Se contacta en 48–72 horas y se concilia la medicación con lo que hay realmente en casa.",
+  "tema": "cronicos",
+  "l": "comunitaria/gestion-de-casos-y-alta/",
+  "id": 174
+ },
+ {
+  "q": "Una enfermera con un título obtenido fuera de la Unión Europea quiere trabajar en España. ¿Ante quién solicita la homologación al Grado en Enfermería?",
+  "o": [
+   "Ministerio de Ciencia, Innovación y Universidades",
+   "Ministerio de Sanidad",
+   "El colegio de enfermería de su provincia",
+   "La consejería de salud de su comunidad"
+  ],
+  "a": 0,
+  "x": "Los títulos de fuera de la UE se homologan ante el Ministerio de Ciencia, Innovación y Universidades (Real Decreto 889/2022). Los de la UE se reconocen ante el Ministerio de Sanidad.",
+  "tema": "historia",
+  "l": "formacion/homologacion-de-titulos/",
+  "id": 175
  }
 ]
