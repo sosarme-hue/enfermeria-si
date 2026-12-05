@@ -2421,5 +2421,143 @@
   "tema": "historia",
   "l": "formacion/homologacion-de-titulos/",
   "id": 175
+ },
+ {
+  "q": "Al hacer un electrocardiograma se han intercambiado los electrodos de los dos brazos. ¿Qué se verá en el trazado?",
+  "o": [
+   "Una elevación del ST en V1 y V2",
+   "Un trazado completamente plano",
+   "La onda P invertida en la derivación I",
+   "Ningún cambio, da igual qué brazo"
+  ],
+  "a": 2,
+  "x": "Intercambiar los electrodos de los brazos invierte la onda P en la derivación I. El rojo (RA) va en el brazo derecho y el amarillo (LA) en el izquierdo.",
+  "tema": "tecnicas",
+  "l": "tecnicas/electrocardiograma/",
+  "id": 176
+ },
+ {
+  "q": "¿Cuándo suele aparecer la trombocitopenia inducida por heparina?",
+  "o": [
+   "En las primeras 24 horas",
+   "Normalmente entre el día 5 y el 14",
+   "Al cabo de tres meses",
+   "Solo al suspender la heparina"
+  ],
+  "a": 1,
+  "x": "Es una caída de plaquetas de más del 50 %, normalmente entre el día 5 y el 14, con riesgo paradójico de trombosis.",
+  "tema": "farmacos",
+  "l": "farmacos/heparinas/",
+  "id": 177
+ },
+ {
+  "q": "Una persona con diabetes tiene una glucemia de 58 mg/dl, está consciente y puede tragar. ¿Qué haces?",
+  "o": [
+   "Le pones glucagón intramuscular",
+   "Le das una comida completa y mides al día siguiente",
+   "Le pones una dosis extra de insulina rápida",
+   "Le das 15 g de hidratos de absorción rápida y vuelves a medir a los 15 minutos"
+  ],
+  "a": 3,
+  "x": "Se dan 15 g de hidratos rápidos (por ejemplo, 150 ml de zumo o 3 comprimidos de glucosa) y se mide a los 15 minutos; si sigue por debajo de 70, se repite.",
+  "tema": "urgencias",
+  "l": "tecnicas/hipoglucemia-y-cetoacidosis/",
+  "id": 178
+ },
+ {
+  "q": "¿Cuándo se recomienda la vacuna de la tosferina (dTpa) en el embarazo?",
+  "o": [
+   "En cada embarazo, a partir de la semana 27, preferentemente en la 27 o la 28",
+   "Solo en el primer embarazo, en la semana 12",
+   "Después del parto, nunca durante el embarazo",
+   "Solo si hay un brote de tosferina"
+  ],
+  "a": 0,
+  "x": "Se pone en cada embarazo: los anticuerpos pasan al bebé y lo protegen en sus primeros meses, cuando la tosferina es más grave.",
+  "tema": "vacunas",
+  "l": "vacunas/embarazo-adultos-y-mayores/",
+  "id": 179
+ },
+ {
+  "q": "Con el método CAM (Confusion Assessment Method), ¿cuándo hay delirium?",
+  "o": [
+   "Basta con que tenga el pensamiento desorganizado",
+   "Si cumple los cuatro rasgos a la vez",
+   "Si hay comienzo agudo o curso fluctuante e inatención, y además pensamiento desorganizado o alteración de la consciencia",
+   "Si saca 4 puntos o más"
+  ],
+  "a": 2,
+  "x": "Hay delirium si se cumplen los rasgos 1 (comienzo agudo y curso fluctuante) y 2 (inatención), más el 3 o el 4. Los 4 puntos son el corte del 4AT, no del CAM.",
+  "tema": "escalas",
+  "l": "escalas/delirium-cam-y-4at/",
+  "id": 180
+ },
+ {
+  "q": "¿Qué tienen de particular los diagnósticos enfermeros de riesgo, como «Riesgo de caídas del adulto»?",
+  "o": [
+   "No tienen características definitorias, porque el problema todavía no ha aparecido",
+   "Solo los puede formular un médico",
+   "No llevan factores de riesgo",
+   "No se pueden acompañar de intervenciones NIC"
+  ],
+  "a": 0,
+  "x": "Un diagnóstico se formula con la etiqueta, los factores relacionados o de riesgo y las características definitorias. Los de riesgo no tienen estas últimas.",
+  "tema": "proceso",
+  "l": "proceso-enfermero/diagnosticos-frecuentes/",
+  "id": 181
+ },
+ {
+  "q": "En una visita domiciliaria, ¿qué revisión ayuda más a detectar duplicidades y errores de medicación?",
+  "o": [
+   "Preguntar solo si toma «las pastillas de siempre»",
+   "Mirar únicamente el informe de alta",
+   "Contar cuántas cajas hay en total",
+   "Comparar la medicación que hay realmente en casa con la pautada"
+  ],
+  "a": 3,
+  "x": "Revisar la medicación real que hay en casa frente a la pautada es donde aparecen las duplicidades y los errores.",
+  "tema": "seguridad",
+  "l": "comunitaria/visita-domiciliaria/",
+  "id": 182
+ },
+ {
+  "q": "Según la OMS, con datos de 2023, ¿cuántas enfermeras hay aproximadamente en el mundo?",
+  "o": [
+   "Unos 3 millones",
+   "Unos 29,8 millones",
+   "Unos 100 millones",
+   "Unos 300 millones"
+  ],
+  "a": 1,
+  "x": "La OMS cifra en 29,8 millones las enfermeras del mundo en 2023, con un déficit estimado de 5,8 millones.",
+  "tema": "historia",
+  "l": "en-el-mundo/",
+  "id": 183
+ },
+ {
+  "q": "En las preguntas de control del asma de las últimas 4 semanas, una persona responde que sí a tres de las cuatro. ¿Cómo está su asma?",
+  "o": [
+   "Bien controlada",
+   "Parcialmente controlada",
+   "Mal controlada",
+   "No se puede saber sin espirometría"
+  ],
+  "a": 2,
+  "x": "Ninguna respuesta afirmativa es asma bien controlada, una o dos parcialmente controlada, y tres o cuatro mal controlada.",
+  "tema": "cronicos",
+  "l": "cronicos/asma/",
+  "id": 184
+ },
+ {
+  "q": "Mito o realidad: «Los diuréticos conviene tomarlos por la noche, antes de dormir».",
+  "o": [
+   "Realidad",
+   "Mito"
+  ],
+  "a": 1,
+  "x": "Mito. Se toman por la mañana (y la segunda dosis, si la hay, a mediodía) para no tener que levantarse por la noche a orinar.",
+  "tema": "mitos",
+  "l": "farmacos/diureticos/",
+  "id": 185
  }
 ]
