@@ -2559,5 +2559,143 @@
   "tema": "mitos",
   "l": "farmacos/diureticos/",
   "id": 185
+ },
+ {
+  "q": "Un paciente con EPOC necesita recibir una FiO₂ exacta. ¿Qué dispositivo es el de elección?",
+  "o": [
+   "Gafas nasales",
+   "Mascarilla con reservorio",
+   "Mascarilla simple",
+   "Mascarilla con efecto Venturi"
+  ],
+  "a": 3,
+  "x": "La mascarilla Venturi aporta una FiO₂ fija (del 24 al 60 % según la válvula), por eso es la de elección cuando hace falta precisión, como en la EPOC.",
+  "tema": "tecnicas",
+  "l": "tecnicas/oxigenoterapia/",
+  "id": 186
+ },
+ {
+  "q": "¿Qué hay que explicar a una persona que empieza a tomar doxiciclina?",
+  "o": [
+   "Que la tome con muy poca agua",
+   "Que la tome con un vaso de agua lleno y no se tumbe en 30 minutos",
+   "Que la tome justo antes de acostarse",
+   "Que no necesita protegerse del sol"
+  ],
+  "a": 1,
+  "x": "La doxiciclina puede lesionar el esófago: se toma con un vaso de agua lleno y sin tumbarse en los 30 minutos siguientes. Además, conviene protegerse del sol.",
+  "tema": "farmacos",
+  "l": "farmacos/antibioticos/",
+  "id": 187
+ },
+ {
+  "q": "En la escala de Braden, con los puntos de corte más utilizados, ¿qué riesgo indica una puntuación de 11?",
+  "o": [
+   "Bajo",
+   "Moderado",
+   "Alto",
+   "Muy alto"
+  ],
+  "a": 2,
+  "x": "Con los cortes más usados, 10–12 puntos es riesgo alto; 9 o menos, muy alto; 13–14, moderado, y 15–18, bajo. Algunos centros usan otros cortes.",
+  "tema": "escalas",
+  "l": "escalas/braden/",
+  "id": 188
+ },
+ {
+  "q": "En el shock séptico, ¿qué presión arterial media se busca al principio en un adulto menor de 65 años?",
+  "o": [
+   "65 mmHg",
+   "50 mmHg",
+   "80 mmHg",
+   "100 mmHg"
+  ],
+  "a": 0,
+  "x": "La guía Surviving Sepsis de 2026 fija una presión arterial media inicial de 65 mmHg (60–65 en mayores de 65 años) y una diuresis de al menos 0,5 ml/kg/h.",
+  "tema": "urgencias",
+  "l": "tecnicas/sepsis/",
+  "id": 189
+ },
+ {
+  "q": "Una persona con EPOC tiene pautada oxigenoterapia crónica domiciliaria. ¿Cuánto tiempo al día debe usarla como mínimo?",
+  "o": [
+   "Solo por la noche, unas 8 horas",
+   "Solo cuando note ahogo",
+   "Al menos 15 horas",
+   "Al menos 4 horas"
+  ],
+  "a": 2,
+  "x": "Se indica si la PaO₂ es de 55 mmHg o menos (o de 60 o menos con hipertensión pulmonar, edemas o poliglobulia), y debe usarse al menos 15 horas al día.",
+  "tema": "cronicos",
+  "l": "cronicos/epoc/",
+  "id": 190
+ },
+ {
+  "q": "En un catéter venoso central, ¿cada cuánto se cambia un apósito transparente que está limpio, seco y bien pegado?",
+  "o": [
+   "Cada 24 horas",
+   "Cada 2 días",
+   "Solo cuando se retira el catéter",
+   "Cada 7 días"
+  ],
+  "a": 3,
+  "x": "El apósito transparente se cambia cada 7 días, o antes si está despegado, húmedo o sucio. El de gasa, cada 2 días.",
+  "tema": "seguridad",
+  "l": "tecnicas/cateter-central-y-picc/",
+  "id": 191
+ },
+ {
+  "q": "¿A partir de qué edad puede darse ibuprofeno a un bebé con fiebre?",
+  "o": [
+   "Desde el nacimiento",
+   "A partir de los 3 meses",
+   "A partir de 1 año",
+   "A partir de los 2 años"
+  ],
+  "a": 1,
+  "x": "El ibuprofeno se usa a partir de los 3 meses. Los antitérmicos se dosifican por peso, no por edad, y se dan para aliviar el malestar, no para bajar el número.",
+  "tema": "etapas",
+  "l": "etapas-de-la-vida/salud-infantil/",
+  "id": 192
+ },
+ {
+  "q": "Una embarazada no está inmunizada frente al sarampión. ¿Cuándo se le pone la triple vírica?",
+  "o": [
+   "Después del parto",
+   "En el primer trimestre",
+   "A partir de la semana 27",
+   "En cualquier trimestre, durante la campaña"
+  ],
+  "a": 0,
+  "x": "La triple vírica y la varicela son vacunas de virus vivos y no se ponen durante el embarazo. Si la mujer no está inmunizada, se vacuna después del parto.",
+  "tema": "vacunas",
+  "l": "vacunas/embarazo-adultos-y-mayores/",
+  "id": 193
+ },
+ {
+  "q": "Una mujer cuida desde hace tres años a su madre con demencia, sin relevo ni apoyos. Duerme 4–5 horas, está agotada y su Zarit es de 62. ¿Qué diagnóstico enfermero (NANDA-I) recoge esta sobrecarga?",
+  "o": [
+   "Deterioro de la memoria",
+   "Riesgo de caídas",
+   "Exceso de volumen de líquidos",
+   "Cansancio del rol de cuidador"
+  ],
+  "a": 3,
+  "x": "Es «Cansancio del rol de cuidador», relacionado con cuidados continuos sin relevo y falta de apoyos. Un Zarit de 62 indica sobrecarga intensa.",
+  "tema": "proceso",
+  "l": "proceso-enfermero/plan-de-cuidados-persona-cuidadora/",
+  "id": 194
+ },
+ {
+  "q": "Mito o realidad: «Después de usar un corticoide inhalado conviene enjuagarse la boca y escupir el agua».",
+  "o": [
+   "Realidad",
+   "Mito"
+  ],
+  "a": 0,
+  "x": "Realidad. Enjuagarse la boca y escupir el agua tras un corticoide inhalado ayuda a evitar hongos y ronquera.",
+  "tema": "mitos",
+  "l": "tecnicas/inhaladores/",
+  "id": 195
  }
 ]
