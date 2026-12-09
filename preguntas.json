@@ -2697,5 +2697,143 @@
   "tema": "mitos",
   "l": "tecnicas/inhaladores/",
   "id": 195
+ },
+ {
+  "q": "Para canalizar una vía venosa periférica en la mayoría de adultos, o para una transfusión, ¿qué calibre orientativo se usa?",
+  "o": [
+   "14–16 G",
+   "18–20 G",
+   "22–24 G",
+   "26 G"
+  ],
+  "a": 1,
+  "x": "Se usan 18–20 G para la mayoría de adultos y transfusiones; 22–24 G para venas finas o tratamientos cortos, y 14–16 G para reponer volumen muy rápido.",
+  "tema": "tecnicas",
+  "l": "tecnicas/via-venosa-periferica/",
+  "id": 196
+ },
+ {
+  "q": "Al inflar el balón de una sonda vesical, el paciente se queja de dolor. ¿Qué haces?",
+  "o": [
+   "Terminas de inflarlo despacio para que se adapte",
+   "Tiras de la sonda hasta notar resistencia",
+   "Le pides que respire hondo y sigues",
+   "Lo desinflas enseguida, porque la sonda puede estar en la uretra"
+  ],
+  "a": 3,
+  "x": "Si al inflar el balón el paciente nota dolor, hay que desinflarlo enseguida: la sonda puede estar todavía en la uretra.",
+  "tema": "seguridad",
+  "l": "tecnicas/sondaje-vesical/",
+  "id": 197
+ },
+ {
+  "q": "Una persona que toma clopidogrel necesita un inhibidor de la bomba de protones. ¿Cuál se prefiere?",
+  "o": [
+   "Omeprazol",
+   "Esomeprazol",
+   "Pantoprazol",
+   "Cualquiera, no hay diferencias"
+  ],
+  "a": 2,
+  "x": "El omeprazol y el esomeprazol reducen el efecto del clopidogrel, por lo que con este se prefiere el pantoprazol.",
+  "tema": "farmacos",
+  "l": "farmacos/protectores-gastricos/",
+  "id": 198
+ },
+ {
+  "q": "Según las equivalencias aproximadas entre corticoides, ¿a cuánta dexametasona equivalen 5 mg de prednisona?",
+  "o": [
+   "0,75 mg",
+   "4 mg",
+   "7,5 mg",
+   "20 mg"
+  ],
+  "a": 0,
+  "x": "5 mg de prednisona equivalen aproximadamente a 0,75 mg de dexametasona, 4 mg de metilprednisolona o 20 mg de hidrocortisona.",
+  "tema": "farmacos",
+  "l": "farmacos/corticoides/",
+  "id": 199
+ },
+ {
+  "q": "Paciente hospitalizado que se cayó en este ingreso, lleva una vía venosa y tiene la marcha débil (sin más factores). ¿Qué puntuación tiene en la escala de Morse y qué riesgo indica con los cortes originales?",
+  "o": [
+   "35 puntos, riesgo bajo",
+   "45 puntos, riesgo bajo",
+   "55 puntos, riesgo alto",
+   "65 puntos, riesgo alto"
+  ],
+  "a": 2,
+  "x": "Caída previa 25 + vía venosa 20 + marcha débil 10 = 55. Con los cortes del estudio original, 51 o más es riesgo alto.",
+  "tema": "escalas",
+  "l": "escalas/morse/",
+  "id": 200
+ },
+ {
+  "q": "A una persona con traqueostomía se le ha salido la cánula. Mientras pides ayuda urgente, ¿por dónde le aplicas oxígeno?",
+  "o": [
+   "Solo por el estoma",
+   "A la vez por la cara y por el estoma",
+   "Solo por la cara, tapando el estoma",
+   "No se aplica oxígeno hasta recolocar la cánula"
+  ],
+  "a": 1,
+  "x": "Si la cánula se sale o se obstruye, se pide ayuda urgente y se aplica oxígeno a la vez por la cara y por el estoma, siguiendo el algoritmo del centro.",
+  "tema": "urgencias",
+  "l": "tecnicas/traqueostomia-y-aspiracion/",
+  "id": 201
+ },
+ {
+  "q": "¿Qué norma permite que el título español de enfermería se reconozca de forma automática en toda la Unión Europea?",
+  "o": [
+   "El Real Decreto 954/2015",
+   "El Tratado de Lisboa",
+   "La Ley 44/2003",
+   "La Directiva 2005/36/CE"
+  ],
+  "a": 3,
+  "x": "El reconocimiento es automático gracias a la Directiva 2005/36/CE, aunque hay que inscribirse en el organismo regulador del país y, en general, acreditar el idioma.",
+  "tema": "historia",
+  "l": "formacion/trabajar-en-el-extranjero/",
+  "id": 202
+ },
+ {
+  "q": "Mito o realidad: «Un estoma sano duele al tocarlo».",
+  "o": [
+   "Realidad",
+   "Mito"
+  ],
+  "a": 1,
+  "x": "Mito. Un estoma sano es rojo o rosado, húmedo y brillante, y no duele al tocarlo porque no tiene terminaciones nerviosas, aunque sangra con facilidad si se roza.",
+  "tema": "mitos",
+  "l": "tecnicas/cuidado-de-ostomias/",
+  "id": 203
+ },
+ {
+  "q": "Una mujer que toma levotiroxina por hipotiroidismo acaba de saber que está embarazada. ¿Qué debe hacer?",
+  "o": [
+   "Avisar enseguida, porque las necesidades aumentan desde el principio",
+   "Dejar la levotiroxina durante el primer trimestre",
+   "Esperar a la revisión de la semana 20 para ajustarla",
+   "Nada, la dosis no cambia en el embarazo"
+  ],
+  "a": 0,
+  "x": "En el embarazo las necesidades de levotiroxina aumentan desde el principio, así que la mujer en tratamiento debe avisar en cuanto sepa que está embarazada.",
+  "tema": "etapas",
+  "l": "cronicos/hipotiroidismo/",
+  "id": 204
+ },
+ {
+  "q": "Una mujer con osteoporosis recibe denosumab. ¿Qué es importante que sepa?",
+  "o": [
+   "Que es una pastilla semanal en ayunas",
+   "Que se pone una vez al año en perfusión",
+   "Que no debe retrasarlo ni dejarlo sin un plan, porque se pierde hueso rápido",
+   "Que puede dejarlo en cuanto mejore la densitometría"
+  ],
+  "a": 2,
+  "x": "El denosumab es una inyección subcutánea cada 6 meses. Al dejarlo la pérdida de hueso es rápida y aumentan las fracturas de vértebra, así que no se retrasa ni se suspende sin un plan.",
+  "tema": "cronicos",
+  "l": "cronicos/osteoporosis/",
+  "id": 205
  }
 ]
