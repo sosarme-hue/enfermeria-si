@@ -2835,5 +2835,143 @@
   "tema": "cronicos",
   "l": "cronicos/osteoporosis/",
   "id": 205
+ },
+ {
+  "q": "En una extracción de sangre venosa con varios tubos, ¿cuál de estos se llena antes?",
+  "o": [
+   "El de EDTA (tapón lila), para el hemograma",
+   "El de fluoruro (tapón gris), para la glucosa",
+   "El de citrato (tapón azul claro), para la coagulación",
+   "Da igual el orden si se invierten bien los tubos"
+  ],
+  "a": 2,
+  "x": "El orden recomendado es: hemocultivos, citrato (coagulación), suero, heparina, EDTA y fluoruro u oxalato. Los colores pueden variar según el fabricante, así que hay que comprobar el aditivo en la etiqueta.",
+  "tema": "tecnicas",
+  "l": "tecnicas/extraccion-de-sangre/",
+  "id": 206
+ },
+ {
+  "q": "Un adulto de 70 kg lleva más de 5 minutos convulsionando y aún no tiene vía venosa. ¿Qué pauta de midazolam es la habitual?",
+  "o": [
+   "1 mg intramuscular",
+   "10 mg intramuscular o bucal",
+   "0,2 mg intramuscular y luego 0,1 mg cada minuto",
+   "50 mg por vía oral"
+  ],
+  "a": 1,
+  "x": "En una crisis de más de 5 minutos, en adultos de más de 40 kg se dan 10 mg de midazolam intramuscular o bucal, o intravenoso según protocolo. Son dosis orientativas: sigue siempre el protocolo y la indicación médica.",
+  "tema": "urgencias",
+  "l": "farmacos/farmacos-de-urgencias/",
+  "id": 207
+ },
+ {
+  "q": "¿Cuál es la puntuación máxima total de la escala de Tinetti?",
+  "o": [
+   "12 puntos",
+   "16 puntos",
+   "24 puntos",
+   "28 puntos"
+  ],
+  "a": 3,
+  "x": "La parte de equilibrio suma hasta 16 puntos y la de marcha hasta 12, en total 28. Cuanto más baja la puntuación, mayor el riesgo de caídas.",
+  "tema": "escalas",
+  "l": "escalas/tinetti/",
+  "id": 208
+ },
+ {
+  "q": "Con la automedida de la tensión en casa (AMPA) bien hecha, ¿a partir de qué media se considera hipertensión?",
+  "o": [
+   "135/85 mmHg o más",
+   "140/90 mmHg o más",
+   "130/80 mmHg o más",
+   "120/70 mmHg o más"
+  ],
+  "a": 0,
+  "x": "En la AMPA, una media de 135/85 mmHg o más es hipertensión (en consulta el corte es 140/90 y en la MAPA de 24 horas, 130/80). Se mide 7 días, mínimo 3, y se descarta el primer día.",
+  "tema": "cronicos",
+  "l": "cronicos/hipertension-arterial/",
+  "id": 209
+ },
+ {
+  "q": "Una persona toma metotrexato oral para la artritis. ¿Qué error es uno de los más graves y repetidos con este fármaco?",
+  "o": [
+   "Tomarlo con el estómago lleno",
+   "Partir el comprimido por la mitad",
+   "Tomarlo a diario en lugar de una vez a la semana",
+   "Tomarlo por la noche en vez de por la mañana"
+  ],
+  "a": 2,
+  "x": "El metotrexato oral semanal es un medicamento de alto riesgo: tomarlo a diario en lugar de una vez a la semana puede ser mortal. Hay que comprobar siempre el día de la semana y explicarlo al paciente y a la familia.",
+  "tema": "farmacos",
+  "l": "farmacos/medicamentos-de-alto-riesgo/",
+  "id": 210
+ },
+ {
+  "q": "Al revisar la nevera del centro ves que la temperatura de las vacunas ha salido del rango de +2 a +8 °C. ¿Qué haces?",
+  "o": [
+   "Las tiras todas enseguida",
+   "Las sigues usando si no se han congelado",
+   "Las pasas a otra nevera y las usas con normalidad",
+   "Las separas, las marcas como «no usar» y consultas al servicio de vacunas"
+  ],
+  "a": 3,
+  "x": "Si la temperatura ha salido del rango, no se tiran ni se usan las vacunas: se separan, se marcan como «no usar» y se consulta al servicio de vacunas de la comunidad.",
+  "tema": "vacunas",
+  "l": "vacunas/administracion-y-cadena-de-frio/",
+  "id": 211
+ },
+ {
+  "q": "¿Qué enfermera puso la relación entre enfermera y paciente en el centro del cuidado, sobre todo en salud mental?",
+  "o": [
+   "Virginia Henderson",
+   "Hildegard Peplau",
+   "Mary Seacole",
+   "Florence Nightingale"
+  ],
+  "a": 1,
+  "x": "Hildegard Peplau (1909–1999) puso la relación entre enfermera y paciente en el centro del cuidado, sobre todo en salud mental. Virginia Henderson es la de las 14 necesidades básicas.",
+  "tema": "historia",
+  "l": "historia/",
+  "id": 212
+ },
+ {
+  "q": "En el diagnóstico enfermero «Dolor agudo», ¿cuál es el dato principal en el que se apoya?",
+  "o": [
+   "Lo que dice la persona",
+   "Los cambios en la tensión arterial y el pulso",
+   "La expresión de la cara",
+   "Que pida analgesia"
+  ],
+  "a": 0,
+  "x": "En el dolor agudo, lo que dice la persona es el dato principal. La escala de dolor, la expresión facial, la posición antiálgica y los cambios en las constantes lo completan.",
+  "tema": "proceso",
+  "l": "proceso-enfermero/diagnosticos-frecuentes/",
+  "id": 213
+ },
+ {
+  "q": "Una persona mayor se levanta varias veces por la noche para ir al baño. ¿Qué consejo ayuda a evitar una caída al levantarse?",
+  "o": [
+   "Levantarse rápido para no marearse",
+   "Dejar la habitación a oscuras para no desvelarse",
+   "Llevar zapatillas abiertas, que se ponen más deprisa",
+   "Sentarse unos segundos en el borde de la cama, mover los pies y levantarse despacio"
+  ],
+  "a": 3,
+  "x": "Muchas caídas ocurren al levantarse por la noche por una bajada de tensión. Ayuda sentarse unos segundos en el borde de la cama, mover los pies y levantarse despacio, con una luz nocturna en el camino al baño.",
+  "tema": "etapas",
+  "l": "cuidados-en-casa/prevenir-caidas/",
+  "id": 214
+ },
+ {
+  "q": "Mito o realidad: «En la glucemia capilar hay que desechar siempre la primera gota de sangre».",
+  "o": [
+   "Realidad",
+   "Mito"
+  ],
+  "a": 1,
+  "x": "Es un mito: si las manos se han lavado con agua y jabón y están bien secas, se puede usar la primera gota. Lo que sí falsea el resultado son los restos de azúcar en los dedos y apretar con fuerza.",
+  "tema": "mitos",
+  "l": "tecnicas/glucemia-capilar/",
+  "id": 215
  }
 ]
