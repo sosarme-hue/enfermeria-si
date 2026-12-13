@@ -2973,5 +2973,143 @@
   "tema": "mitos",
   "l": "tecnicas/glucemia-capilar/",
   "id": 215
+ },
+ {
+  "q": "¿Qué tipo de vuelta de vendaje se usa en articulaciones como el codo, la rodilla o el tobillo?",
+  "o": [
+   "Recurrente",
+   "Circular",
+   "En ocho",
+   "Espiral"
+  ],
+  "a": 2,
+  "x": "La vuelta en ocho se usa en articulaciones y permite algo de movimiento. La recurrente es para extremos redondeados, como un muñón o la cabeza.",
+  "tema": "tecnicas",
+  "l": "tecnicas/vendajes/",
+  "id": 216
+ },
+ {
+  "q": "Un paciente acaba de empezar a tomar doxazosina para la tensión. ¿De qué efecto adverso conviene avisarle?",
+  "o": [
+   "Mareo al levantarse, sobre todo con la primera dosis",
+   "Tos seca persistente",
+   "Estreñimiento",
+   "Hinchazón de tobillos"
+  ],
+  "a": 0,
+  "x": "La doxazosina puede dar mareo al levantarse, sobre todo con la primera dosis. En mayores conviene tomar la tensión también de pie para detectar la hipotensión ortostática, causa de caídas.",
+  "tema": "farmacos",
+  "l": "farmacos/antihipertensivos/",
+  "id": 217
+ },
+ {
+  "q": "Una mujer de 80 años obtiene 5 puntos en la escala de Lawton y Brody. ¿Cómo se interpreta, de forma orientativa?",
+  "o": [
+   "Independiente",
+   "Dependencia leve",
+   "Dependencia total",
+   "Dependencia moderada"
+  ],
+  "a": 3,
+  "x": "De 4 a 5 puntos es una dependencia moderada. La escala va de 0 a 8 y valora las actividades instrumentales, que suelen perderse antes que las básicas.",
+  "tema": "escalas",
+  "l": "escalas/lawton-brody/",
+  "id": 218
+ },
+ {
+  "q": "¿Hace falta estar en ayunas para un análisis de colesterol?",
+  "o": [
+   "Sí, siempre, al menos 12 horas",
+   "No, salvo que los triglicéridos sean muy altos",
+   "Solo si se quiere medir el HDL",
+   "Sí, y sin beber ni agua"
+  ],
+  "a": 1,
+  "x": "No hace falta estar en ayunas salvo que los triglicéridos sean muy altos. Para decidir el tratamiento se usa el colesterol LDL.",
+  "tema": "cronicos",
+  "l": "cronicos/dislipemia/",
+  "id": 219
+ },
+ {
+  "q": "En el soporte vital avanzado pediátrico, ¿qué dosis de adrenalina intravenosa o intraósea se administra?",
+  "o": [
+   "1 mg, igual que en el adulto",
+   "0,5 mg por vía intramuscular",
+   "100 µg/kg en un solo bolo",
+   "10 µg/kg (máximo 1 mg), cada 3–5 minutos"
+  ],
+  "a": 3,
+  "x": "Se dan 10 µg/kg, con un máximo de 1 mg, cada 3–5 minutos. Para no calcular con prisa conviene usar una cinta o una tabla de dosis por peso o por talla.",
+  "tema": "urgencias",
+  "l": "tecnicas/soporte-vital-pediatrico/",
+  "id": 220
+ },
+ {
+  "q": "Sales de la habitación de un paciente en aislamiento por transmisión aérea. ¿Cómo y dónde te quitas el respirador FFP2 o FFP3?",
+  "o": [
+   "Lo primero de todo, junto a la cama",
+   "Fuera de la habitación, cogiéndolo por las gomas",
+   "Dentro, doblándolo por la parte delantera",
+   "Da igual cómo, si después te lavas las manos"
+  ],
+  "a": 1,
+  "x": "El respirador se retira de los últimos, por las gomas y fuera de la habitación si el aislamiento era aéreo. Después, higiene de manos de nuevo.",
+  "tema": "seguridad",
+  "l": "tecnicas/equipos-de-proteccion-individual/",
+  "id": 221
+ },
+ {
+  "q": "Una persona en sus últimos días, cuidada en casa, hace ruido de secreciones al respirar. ¿Qué medida sencilla puede ayudar?",
+  "o": [
+   "Darle a beber más agua",
+   "Despertarle cada hora",
+   "Cambiarle de postura",
+   "Dejarle siempre en la misma postura para no molestarle"
+  ],
+  "a": 2,
+  "x": "Al final de la vida la respiración se vuelve irregular y a veces hace ruido de secreciones: cambiarle de postura ayuda. No hay que forzarle a beber.",
+  "tema": "etapas",
+  "l": "cuidados-en-casa/final-de-vida-en-casa/",
+  "id": 222
+ },
+ {
+  "q": "Una mujer que cuida a su madre con demencia ha dejado de ir a sus controles de hipertensión por falta de tiempo. ¿Qué diagnóstico enfermero (NANDA-I) recoge este problema?",
+  "o": [
+   "Autogestión ineficaz de la salud",
+   "Riesgo de caídas",
+   "Deterioro de la movilidad física",
+   "Exceso de volumen de líquidos"
+  ],
+  "a": 0,
+  "x": "Es «Autogestión ineficaz de la salud», relacionada con la falta de tiempo. Se acuerdan con ella citas adaptadas a su horario y la automedida de la tensión (AMPA) en casa.",
+  "tema": "proceso",
+  "l": "proceso-enfermero/plan-de-cuidados-persona-cuidadora/",
+  "id": 223
+ },
+ {
+  "q": "Mito o realidad: «Si una persona con obesidad no llega a su peso ideal, perder unos kilos no le sirve de nada».",
+  "o": [
+   "Realidad",
+   "Mito"
+  ],
+  "a": 1,
+  "x": "Es un mito. Perder un 5–10 % del peso ya mejora la tensión, la glucemia y las articulaciones, y los objetivos se centran en la salud y en hábitos concretos.",
+  "tema": "mitos",
+  "l": "cronicos/obesidad/",
+  "id": 224
+ },
+ {
+  "q": "Una persona de 78 años ha recibido varias dosis de la vacuna de la COVID-19 y ya pasó la enfermedad. ¿Qué se le recomienda en la campaña 2026-2027?",
+  "o": [
+   "Nada, porque ya está protegida",
+   "Dos dosis separadas 4 semanas",
+   "Una sola dosis",
+   "Solo vacunarse si tiene una enfermedad crónica"
+  ],
+  "a": 2,
+  "x": "Desde los 70 años se recomienda una sola dosis, con independencia de las dosis previas o de haber pasado la enfermedad. Puede ponerse el mismo día que la gripe, en otro brazo.",
+  "tema": "vacunas",
+  "l": "vacunas/gripe-y-covid-2026-2027/",
+  "id": 225
  }
 ]
