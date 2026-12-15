@@ -3111,5 +3111,142 @@
   "tema": "vacunas",
   "l": "vacunas/gripe-y-covid-2026-2027/",
   "id": 225
+ },
+ {
+  "q": "Acabas de hacer una gasometría arterial radial a un paciente que toma anticoagulantes. ¿Cuánto tiempo comprimes la zona de punción?",
+  "o": [
+   "1 minuto",
+   "Entre 3 y 5 minutos, como en cualquier paciente",
+   "Al menos 10 minutos",
+   "No hace falta comprimir: basta un apósito"
+  ],
+  "a": 2,
+  "x": "Tras la punción se comprime 3–5 minutos, y al menos 10 si la persona está anticoagulada o tiene alteraciones de la coagulación.",
+  "tema": "tecnicas",
+  "l": "tecnicas/gasometria-arterial/",
+  "id": 226
+ },
+ {
+  "q": "Hay que nebulizar salbutamol a una persona con EPOC que tiene riesgo de retener CO₂. ¿Cómo se hace?",
+  "o": [
+   "Con oxígeno a alto flujo hasta saturar por encima del 98 %",
+   "Con aire comprimido, y el oxígeno por gafas nasales para saturar entre 88 y 92 %",
+   "Sin mascarilla, para que no le agobie",
+   "Con oxígeno al 100 % y sin vigilar la saturación"
+  ],
+  "a": 1,
+  "x": "En la EPOC con riesgo de retener CO₂ se nebuliza con aire comprimido y el oxígeno se da por gafas nasales, buscando una saturación del 88–92 %.",
+  "tema": "farmacos",
+  "l": "farmacos/broncodilatadores/",
+  "id": 227
+ },
+ {
+  "q": "Escala de Norton modificada: estado físico mediano (3), apático (3), sentado (2), movilidad muy limitada (2) e incontinencia ocasional (3). ¿Qué riesgo de lesiones por presión tiene?",
+  "o": [
+   "Mínimo o sin riesgo",
+   "Evidente",
+   "Alto"
+  ],
+  "a": 1,
+  "x": "Suma 13 puntos. En la Norton modificada, 12–14 es riesgo evidente, 5–11 alto y más de 14 mínimo o sin riesgo (los cortes varían según la versión).",
+  "tema": "escalas",
+  "l": "escalas/norton/",
+  "id": 228
+ },
+ {
+  "q": "Según las guías europeas de 2024, ¿cómo se hace el cribado oportunista de la fibrilación auricular en personas de 65 años o más?",
+  "o": [
+   "Con un ecocardiograma anual a todas",
+   "Con una analítica de péptidos natriuréticos",
+   "Con un Holter de 24 horas cada año",
+   "Tomando el pulso 30 segundos cuando acuden por otro motivo"
+  ],
+  "a": 3,
+  "x": "Se recomienda tomar el pulso durante 30 segundos, o usar un dispositivo validado, cuando la persona acude por otro motivo. Si es irregular, se confirma con un electrocardiograma.",
+  "tema": "cronicos",
+  "l": "cronicos/fibrilacion-auricular/",
+  "id": 229
+ },
+ {
+  "q": "Hay que dar tres medicamentos por una sonda de gastrostomía (PEG). ¿Cómo se administran?",
+  "o": [
+   "Uno a uno, lavando con unos 15 ml de agua entre cada uno",
+   "Triturados y mezclados todos juntos en la misma jeringa",
+   "Mezclados con la fórmula de nutrición",
+   "Triturando también los de cubierta entérica"
+  ],
+  "a": 0,
+  "x": "Cada medicamento se da por separado, lavando con unos 15 ml de agua entre uno y otro, sin mezclarlos con la fórmula. Los de liberación retardada o cubierta entérica no se trituran.",
+  "tema": "seguridad",
+  "l": "tecnicas/nutricion-enteral-y-peg/",
+  "id": 230
+ },
+ {
+  "q": "Para que una enfermera pueda indicar medicamentos con receta según guías validadas, necesita una acreditación. ¿Quién la expide?",
+  "o": [
+   "El Ministerio de Sanidad",
+   "El Consejo General de Enfermería",
+   "La comunidad autónoma donde trabaja",
+   "La universidad donde estudió"
+  ],
+  "a": 2,
+  "x": "La acreditación la expide la comunidad autónoma donde trabaja la enfermera, por experiencia profesional acreditada o con un curso, según la comunidad.",
+  "tema": "historia",
+  "l": "formacion/prescripcion-enfermera/",
+  "id": 231
+ },
+ {
+  "q": "Una persona con demencia que vive en casa se ha puesto mucho más confusa y somnolienta en las últimas horas. ¿Qué se aconseja a la familia?",
+  "o": [
+   "Esperar a la próxima revisión: es la evolución normal",
+   "Darle un fármaco para la agitación que haya en casa",
+   "Consultar el mismo día: puede ser un síndrome confusional",
+   "Sujetarla para que no se haga daño"
+  ],
+  "a": 2,
+  "x": "Un empeoramiento brusco, en horas o días, puede ser un síndrome confusional por una infección, un fármaco o deshidratación, y hay que consultar el mismo día.",
+  "tema": "etapas",
+  "l": "cuidados-en-casa/demencia-y-cambios-de-conducta/",
+  "id": 232
+ },
+ {
+  "q": "Tras una anafilaxia, ¿cuándo se extrae la triptasa sérica para confirmar el diagnóstico?",
+  "o": [
+   "Lo antes posible, idealmente en las primeras 2 horas",
+   "A las 24 horas, cuando ya ha pasado la reacción",
+   "Una semana después, en la consulta de alergología",
+   "Nunca: no sirve para el diagnóstico"
+  ],
+  "a": 0,
+  "x": "La triptasa se extrae lo antes posible tras el inicio, idealmente en las primeras 2 horas. La adrenalina intramuscular no debe retrasarse por ello.",
+  "tema": "urgencias",
+  "l": "tecnicas/anafilaxia/",
+  "id": 233
+ },
+ {
+  "q": "En el modelo de la enfermera familiar y comunitaria, ¿cómo se llama la idea de que la persona tenga la misma enfermera de referencia a lo largo del tiempo?",
+  "o": [
+   "Accesibilidad",
+   "Equidad",
+   "Transversalidad",
+   "Longitudinalidad"
+  ],
+  "a": 3,
+  "x": "La longitudinalidad es tener la misma enfermera de referencia a lo largo del tiempo, que conoce a la persona y a su familia.",
+  "tema": "proceso",
+  "l": "comunitaria/enfermeria-familiar-y-comunitaria/",
+  "id": 234
+ },
+ {
+  "q": "Mito o realidad: «Si a una persona mayor se le olvida una dosis, lo mejor es tomar el doble en la siguiente toma».",
+  "o": [
+   "Realidad",
+   "Mito"
+  ],
+  "a": 1,
+  "x": "Mito. En general se toma la dosis olvidada en cuanto se recuerda, salvo que falte poco para la siguiente, y nunca se toma dosis doble.",
+  "tema": "mitos",
+  "l": "cuidados-en-casa/medicacion-en-mayores/",
+  "id": 235
  }
 ]
