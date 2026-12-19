@@ -363,3 +363,9 @@ nav.main a.ddl:hover{background:var(--scrub-soft);text-decoration:none}
 }
 /* Portada: tres accesos finales */
 .grid.three a .go{margin-top:auto;font-weight:700;color:var(--scrub);font-size:.9rem}
+
+/* Selector de idioma (es · ca · en) */
+nav.langs{display:inline-flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:2px}
+nav.langs a{font-size:.8rem;font-weight:700;letter-spacing:.04em;color:var(--muted);text-decoration:none;padding:4px 8px;border-radius:999px;line-height:1.2}
+nav.langs a:hover{color:var(--scrub)}
+nav.langs a[aria-current="true"]{background:var(--scrub);color:#fff}

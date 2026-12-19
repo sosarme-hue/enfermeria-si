@@ -1,7 +1,14 @@
 /* enfermeria.si · herramientas de la página */
 (function(){
   var $ = function(id){ return document.getElementById(id); };
-  var fmt = function(n,d){ return Number(n).toLocaleString('es-ES',{maximumFractionDigits:d||0}); };
+  var LG = (document.documentElement.lang||'es').slice(0,2);
+  var I18N = {
+    es:{loc:'es-ES', red3:'Un parámetro puntúa 3: valoración urgente', one:'1 página encontrada', many:' páginas encontradas', none:'No hay resultados. Prueba con otra palabra, por ejemplo «heparina», «Glasgow» o «fiebre».', all:function(n){return 'Ver los '+n+' resultados';}, fail:'No se ha podido cargar el buscador.'},
+    ca:{loc:'ca-ES', red3:'Un paràmetre puntua 3: valoració urgent', one:'1 pàgina trobada', many:' pàgines trobades', none:'No hi ha resultats. Prova amb una altra paraula, per exemple «heparina», «Glasgow» o «febre».', all:function(n){return 'Mostra els '+n+' resultats';}, fail:'No s’ha pogut carregar el cercador.'},
+    en:{loc:'en-GB', red3:'One parameter scores 3: urgent assessment', one:'1 page found', many:' pages found', none:'No results. Try another word, for example “heparin”, “Glasgow” or “fever”.', all:function(n){return 'See all '+n+' results';}, fail:'The search could not be loaded.'}
+  };
+  var L = I18N[LG] || I18N.es;
+  var fmt = function(n,d){ return Number(n).toLocaleString(L.loc,{maximumFractionDigits:d||0}); };
 
   // Ritmo de goteo
   if ($('vol')) {
@@ -23,7 +30,7 @@
       var t=0; f.querySelectorAll('select').forEach(function(s){ t+=Number(s.value); });
       out.textContent=t;
       if(sev){ for(var i=0;i<bands.length;i++){ if(t<=bands[i][0]){ sev.textContent=bands[i][1]; sev.style.color='var(--'+bands[i][2]+')'; break; } } }
-      if(sev && f.dataset.red3 && t<5){ var r=false; f.querySelectorAll('select').forEach(function(s){ if(Number(s.value)===3) r=true; }); if(r){ sev.textContent='Un parámetro puntúa 3: valoración urgente'; sev.style.color='var(--warn)'; } }
+      if(sev && f.dataset.red3 && t<5){ var r=false; f.querySelectorAll('select').forEach(function(s){ if(Number(s.value)===3) r=true; }); if(r){ sev.textContent=L.red3; sev.style.color='var(--warn)'; } }
     };
     f.addEventListener('change',calc); f.addEventListener('submit',function(e){e.preventDefault();}); calc();
   });
@@ -86,7 +93,7 @@
   var form = document.querySelector('form.search');
   if (form && form.dataset.src) {
     var box = $('resultados'), inp = form.querySelector('input[type=search]'), I = null, full = form.classList.contains('page');
-    var norm = function(s){ return s.toLocaleLowerCase('es').normalize('NFD').replace(/[̀-ͯ]/g,''); };
+    var norm = function(s){ return s.toLocaleLowerCase(L.loc).normalize('NFD').replace(/[̀-ͯ]/g,''); };
     var href = function(p){ var h = form.dataset.root + p; if (form.dataset.ix && (h==='' || h.slice(-1)==='/')) h += 'index.html'; return h; };
     var snip = function(t, terms){
       var n = norm(t), k = n.indexOf(terms[0]); if (k < 0) return null;
@@ -152,16 +159,16 @@
       var mterms = []; groups.forEach(function(g){ g.forEach(function(q){ mterms.push(q); }); });
       var max = full ? 50 : 8;
       var n = document.createElement('p'); n.className='n';
-      n.textContent = hits.length ? (hits.length===1 ? '1 página encontrada' : hits.length+' páginas encontradas') : 'No hay resultados. Prueba con otra palabra, por ejemplo «heparina», «Glasgow» o «fiebre».';
+      n.textContent = hits.length ? (hits.length===1 ? L.one : hits.length+L.many) : L.none;
       box.appendChild(n);
       hits.slice(0,max).forEach(function(h){ var p=h[1], a=document.createElement('a'); a.href=href(p[1]);
         var b=document.createElement('b'); mark(b,p[0],mterms); a.appendChild(b);
         var s=document.createElement('span'), sn=null;
         if (norm(p[0]+' '+p[2]).indexOf(mterms[0])<0 && p[4]) { for (var j=0;j<mterms.length && !sn;j++) sn = snip(p[4],[mterms[j]]); }
         mark(s, sn||p[2], mterms); a.appendChild(s); box.appendChild(a); });
-      if (!full && hits.length>max){ var m=document.createElement('a'); m.className='more'; m.href=href('buscar/')+'?q='+encodeURIComponent(raw); m.textContent='Ver los '+hits.length+' resultados'; box.appendChild(m); }
+      if (!full && hits.length>max){ var m=document.createElement('a'); m.className='more'; m.href=href('buscar/')+'?q='+encodeURIComponent(raw); m.textContent=L.all(hits.length); box.appendChild(m); }
     };
-    var load = function(){ if (I) return run(); fetch(form.dataset.src).then(function(r){return r.json();}).then(function(d){ I=d; prep(); run(); }).catch(function(){ box.textContent='No se ha podido cargar el buscador.'; }); };
+    var load = function(){ if (I) return run(); fetch(form.dataset.src).then(function(r){return r.json();}).then(function(d){ I=d; prep(); run(); }).catch(function(){ box.textContent=L.fail; }); };
     form.addEventListener('submit',function(e){ e.preventDefault(); load(); });
     inp.addEventListener('input',load); inp.addEventListener('focus',load,{once:true});
     form.querySelectorAll('input[name=a]').forEach(function(r){ r.addEventListener('change',load); });
