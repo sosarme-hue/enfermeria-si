@@ -8,6 +8,9 @@
 //   ?clave=..&hacer=1&sec=p&umbral=400 -> quita la línea «Webs hermanas» y pone noindex en las fichas cortas
 //   ?clave=..&sitemap=1               -> enseña cuántas URL irían al sitemap nuevo (no cambia nada)
 //   ?clave=..&sitemap=1&hacer=1       -> copia los sitemaps viejos y escribe el sitemap nuevo
+//   &lista=1 (con ver o hacer)        -> la ficha solo queda indexable si está en guardar.txt (páginas que Google
+//                                        ya ha enseñado alguna vez, según Search Console) o si tiene umbral palabras o más
+//   ?clave=..&www=1[&hacer=1]         -> redirección 301 de www.medicapedia.org a medicapedia.org en .htaccess
 //   ?clave=..&deshacer=1&sec=p        -> devuelve esa carpeta tal como estaba
 //   ?clave=..&deshacer_sitemap=1      -> devuelve los sitemaps viejos
 //
@@ -64,6 +67,18 @@ function tramo($n) {
     return '900+';
 }
 $sec = (string)($_GET['sec'] ?? '');
+$GUARDAR = isset($_GET['lista']) ? array_flip(array_filter(array_map('trim', file(__DIR__ . '/guardar.txt')))) : null;
+$WWW_INI = '# BEGIN seo-www'; $WWW_FIN = '# END seo-www';
+$WWW = "$WWW_INI\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteCond %{HTTP_HOST} ^www\\.medicapedia\\.org$ [NC]\nRewriteRule ^(.*)$ https://medicapedia.org/$1 [R=301,L]\n</IfModule>\n$WWW_FIN\n";
+if (isset($_GET['www']) || isset($_GET['deshacer_www'])) {
+    $ht = "$raiz/.htaccess"; $h = is_file($ht) ? file_get_contents($ht) : '';
+    $limpio = preg_replace('#' . preg_quote($WWW_INI, '#') . '.*?' . preg_quote($WWW_FIN, '#') . '\n?#s', '', $h);
+    if (isset($_GET['deshacer_www'])) { file_put_contents($ht, $limpio, LOCK_EX); echo "Redirección www quitada\n"; exit; }
+    $nuevo = $WWW . $limpio;
+    echo $nuevo === $h ? "Ya estaba puesta\n" : "Se pondría al principio de .htaccess:\n\n$WWW\n";
+    if (isset($_GET['hacer']) && $nuevo !== $h) { @mkdir($copia, 0755, true); if (!is_file("$copia/htaccess")) copy($ht, "$copia/htaccess"); file_put_contents($ht, $nuevo, LOCK_EX); echo "Hecho\n"; }
+    exit;
+}
 $umbral = (int)($_GET['umbral'] ?? 0);
 $escribir = isset($_GET['hacer']);
 echo "Raíz: $raiz\n\n";
@@ -130,7 +145,7 @@ foreach (archivos($sec) as $a) {
     $h = file_get_contents("$raiz/$a"); $o = $h;
     $n = palabras($h);
     if ($n < 0) $listados++; else { $tr[tramo($n)] = ($tr[tramo($n)] ?? 0) + 1; }
-    $corta = $n >= 0 && $umbral > 0 && $n < $umbral;
+    $corta = $n >= 0 && $umbral > 0 && $n < $umbral && ($GUARDAR === null || !isset($GUARDAR[$a]));
     if ($corta) { $noidx++; if (count($ejemplos) < 8) $ejemplos[] = "$a ($n palabras)"; } else $quedan++;
     if (!$escribir) continue;
     if (preg_match($FAM, $h, $m)) { if (!isset($fam[$a])) $fam[$a] = $m[0]; $h = preg_replace($FAM, '', $h, 1); }
