@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>enfermeria.si · Dose and dilution calculation</title>
+<meta name="description" content="Three calculations done every day on the ward: how many millilitres to give, what concentration a dilution has and what dose corresponds to body weight. Use them to check your calculation, never instead of thinking it through.">
+<link rel="canonical" href="https://enfermeria.si/en/scales/dose-calculation/">
+<link rel="alternate" hreflang="es-ES" href="https://enfermeria.si/escalas/calculo-de-dosis/">
+<link rel="alternate" hreflang="ca-ES" href="https://enfermeria.si/ca/escales/calcul-de-dosis/">
+<link rel="alternate" hreflang="en" href="https://enfermeria.si/en/scales/dose-calculation/">
+<link rel="alternate" hreflang="x-default" href="https://enfermeria.si/escalas/calculo-de-dosis/">
+<meta property="og:title" content="Dose and dilution calculation">
+<meta property="og:description" content="Three calculations done every day on the ward: how many millilitres to give, what concentration a dilution has and what dose corresponds to body weight. Use them to check your calculation, never instead of thinking it through.">
+<meta property="og:locale" content="en_GB">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bitter:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css?v=1796600000">
+<script src="../../../assets/app.js?v=1796600000" defer></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+window.GA_ID='G-EYMYBSC1PG';
+window.loadGA=function(){if(!window.GA_ID||window._gaOn)return;window._gaOn=1;gtag('consent','update',{analytics_storage:'granted'});var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id='+window.GA_ID;document.head.appendChild(s);gtag('js',new Date());gtag('config',window.GA_ID);};
+try{if(localStorage.getItem('cookies')==='si')loadGA();}catch(e){}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6250668607782976" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../"><svg width="32" height="32" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="10" r="6" fill="var(--rose)"/><path d="M24 44C13 36.5 6 30 6 21c0-5.5 4-9 9-9 4 0 7 2.5 9 6.5" fill="none" stroke="var(--scrub)" stroke-width="5" stroke-linecap="round"/><path d="M24 44c11-7.5 18-14 18-23 0-5.5-4-9-9-9-4 0-7 2.5-9 6.5" fill="none" stroke="var(--scrub)" stroke-width="5" stroke-linecap="round" opacity=".55"/></svg><span class="bt">enfermería<span>.si</span></span></a>
+<nav class="main" aria-label="Sections"><details class="dd"><summary class="cur">Practice</summary><div><a href="../../procedures/">Procedures</a><a href="../../drugs/">Drugs</a><a href="../">Scales and calculators</a><a href="../../nursing-process/">Diagnoses and care plans</a></div></details><details class="dd"><summary>Patients</summary><div><a href="../../chronic-conditions/">Chronic conditions</a><a href="../../vaccines/">Vaccines</a><a href="../../life-stages/">Life stages</a></div></details><details class="dd"><summary>Community</summary><div><a href="../../community/">Community nursing</a><a href="../../care-at-home/">Care at home</a></div></details><details class="dd"><summary>Training</summary><div><a href="../../eir-exam/">EIR</a><a href="../../../quiz/">Quiz</a><a href="../../practice-tests/">Practice tests</a><a href="../../training-and-career/">Training and career</a></div></details><a class="ddl" href="../../../blog/">Blog</a></nav>
+<a class="sbtn" href="../../search/" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Search</span></a>
+<nav class="langs" aria-label="Language"><a href="../../../escalas/calculo-de-dosis/" hreflang="es" lang="es">ES</a><a href="../../../ca/escales/calcul-de-dosis/" hreflang="ca" lang="ca">CA</a><a href="./" hreflang="en" lang="en" aria-current="true">EN</a></nav>
+</div></header>
+<main id="contenido">
+<div class="wrap"><nav class="crumbs" aria-label="You are here"><a href="../../">Home</a> / <a href="../">Scales and calculators</a></nav>
+<div class="art"><article class="art-main">
+<header><span class="label">Calculator</span><h1 style="margin-top:8px">Dose and dilution calculation</h1><p class="lead">Three calculations done every day on the ward: how many millilitres to give, what concentration a dilution has and what dose corresponds to body weight. Use them to check your calculation, never instead of thinking it through.</p>
+<p class="revised">Reviewed in November 2026 · Sources at the end of the page</p></header>
+<div class="doc"><h2>How many millilitres do I give?</h2><div class="tool calc" style="margin-block:18px 24px"><div class="fields"><label>Prescribed dose (mg)<input type="number" inputmode="decimal" min="0" step="any" value="500" data-v="d" ></label><label>Amount in the vial or ampoule (mg)<input type="number" inputmode="decimal" min="0" step="any" value="1000" data-v="m" ></label><label>Volume of the vial or ampoule (ml)<input type="number" inputmode="decimal" min="0" step="any" value="10" data-v="v" ></label></div><div class="result" aria-live="polite"><div><b data-f="d*v/m" data-d="2">—</b><small>ml to give</small></div></div><p class="formula">ml = prescribed dose × volume ÷ amount of drug</p><p class="formula">For guidance only. Always check the result and the prescription.</p></div><h2>What concentration does the dilution have?</h2><div class="tool calc" style="margin-block:18px 24px"><div class="fields"><label>Drug added (mg)<input type="number" inputmode="decimal" min="0" step="any" value="250" data-v="m" ></label><label>Final volume (ml)<input type="number" inputmode="decimal" min="0" step="any" value="50" data-v="v" ></label></div><div class="result" aria-live="polite"><div><b data-f="m/v" data-d="2">—</b><small>mg per ml</small></div><div><b data-f="m*1000/v" data-d="0">—</b><small>µg per ml</small></div></div><p class="formula">concentration = amount of drug ÷ final volume</p><p class="formula">For guidance only. Always check the result and the prescription.</p></div><h2>Dose by weight</h2><div class="tool calc" style="margin-block:18px 24px"><div class="fields"><label>Dose (mg/kg per dose)<input type="number" inputmode="decimal" min="0" step="any" value="15" data-v="k" ></label><label>Weight (kg)<input type="number" inputmode="decimal" min="0" step="any" value="20" data-v="p" ></label><label>Maximum dose per administration (mg)<input type="number" inputmode="decimal" min="0" step="any" value="1000" data-v="x" ></label></div><div class="result" aria-live="polite"><div><b data-f="Math.min(k*p,x)" data-d="1">—</b><small>mg per dose</small></div></div><p class="formula">dose = mg/kg × weight, without exceeding the maximum dose. Example: paracetamol in a 20 kg child.</p><p class="formula">For guidance only. Always check the result and the prescription.</p></div>
+<h2>Safety rules</h2>
+<ul><li>Always write and check the units: mg, µg (micrograms), g, international units. A 1,000-fold error between mg and µg is among the most serious.</li>
+<li>Use the presentation that requires the fewest calculations and, if available, one already diluted by the pharmacy.</li>
+<li>Ask for an independent double check in paediatrics and with high-alert medications (insulin, heparin, opioids, potassium, chemotherapy).</li>
+<li>Be suspicious of a result that requires giving many ampoules or a very small amount: it is usually a unit error.</li></ul>
+<p>Check the dose, dilution and rate in the medicine’s summary of product characteristics (CIMA, from the Spanish Agency of Medicines) or in your hospital’s administration guide.</p>
+
+<section class="sources" id="fuentes"><h2>Sources</h2><ol><li>Instituto para el Uso Seguro de los Medicamentos (ISMP-España, Spain’s Institute for Safe Medication Practices). List of high-alert medications and recommendations to prevent medication errors. <a href="https://www.ismp-espana.org/" rel="noopener">www.ismp-espana.org</a></li><li>Agencia Española de Medicamentos y Productos Sanitarios (Spanish Agency of Medicines and Medical Devices). Centro de Información online de Medicamentos (CIMA): summaries of product characteristics. <a href="https://cima.aemps.es/" rel="noopener">cima.aemps.es</a></li><li>World Health Organization. <i>Medication Without Harm: WHO Global Patient Safety Challenge</i>. Geneva: WHO; 2017. <a href="https://www.who.int/initiatives/medication-without-harm" rel="noopener">www.who.int</a></li></ol></section>
+</div></article>
+<aside class="side"><div class="box"><h3>Related scales</h3><ul><li><a href="../drip-rate/">Drip rate and infusion rate</a></li><li><a href="../infusions/">Continuous infusions</a></li><li><a href="../body-measurements-and-fluid-balance/">BMI, body surface area and fluid balance</a></li><li><a href="../downton/">Downton Scale</a></li><li><a href="../news2/">NEWS2 score</a></li></ul><p style="margin:10px 0 0;font-size:.9rem"><a href="../">See all 22 scales and calculators →</a></p></div><div class="box"><h3>Important</h3><p class="muted" style="font-size:.9rem">This page summarises the evidence and current guidelines. In your workplace, the approved protocol takes precedence and may differ in some details.</p></div></aside>
+</div></div>
+</main>
+<footer><div class="wrap">
+<div>
+<p class="alert"><b>In an emergency, call 112.</b> enfermeria.si offers general health information and does not replace assessment by a professional. For a specific case, ask your nurse or doctor, and always follow your centre’s protocols.</p>
+<p>Every page lists its sources and the date of its last review. Sources are clinical practice guidelines, legislation published in the BOE (Spain’s official gazette) and documents from official bodies such as the Spanish Ministry of Health, the INE and the WHO. <a href="../../sources-and-methodology/">How we write our content</a>.</p>
+</div>
+<div><p><a href="../../legal-notice/">Legal notice</a> · <a href="../../privacy/">Privacy</a> · <a href="../../sources-and-methodology/">Sources</a> · <a href="../../whats-new/">What’s new</a> · <a href="../../practice-tests/">Practice tests</a> · <a href="../../glossary/">Glossary</a> · <a href="../../history/">History</a> · <a href="../../around-the-world/">Around the world</a> · <a href="#" data-cookies>Cookies</a></p><p>© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, unless otherwise stated</p></div>
+</div></footer>
+
+<div class="cookies" id="cookies" role="dialog" aria-label="Cookie notice" hidden>
+<p>We use analytics cookies (Google Analytics) to see which pages are read and to improve the site. They are only turned on if you accept them. <a href="../../privacy/">More information</a></p>
+<div class="cb"><button type="button" data-c="no">Reject</button><button type="button" data-c="si">Accept</button></div>
+</div>
+<script>
+(function(){var b=document.getElementById('cookies'),v=null;try{v=localStorage.getItem('cookies');}catch(e){}
+if(!v)b.hidden=false;
+b.addEventListener('click',function(e){var c=e.target.getAttribute('data-c');if(!c)return;try{localStorage.setItem('cookies',c);}catch(x){}
+if(c==='si')loadGA();else{gtag('consent','update',{analytics_storage:'denied'});document.cookie.split(';').forEach(function(k){k=k.split('=')[0].trim();if(k.indexOf('_ga')===0){document.cookie=k+'=;max-age=0;path=/;domain=.'+location.hostname.replace(/^www\./,'');document.cookie=k+'=;max-age=0;path=/';}});}
+b.hidden=true;});
+document.querySelectorAll('[data-cookies]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();b.hidden=false;});});})();
+</script>
+</body>
+</html>
